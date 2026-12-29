@@ -1,6 +1,13 @@
-# remendon-IA-proyect
-use neo forge 21.1.269 ✅
-remendon
-IA proyect for fun
-you give the remendon a pickaxe and it repair it for 1 copper lingot
-give him 5 pickaxes and is you pet (required for repair pickaxes)
+# 🔧 El Remendón: your pocket mechanic
+
+A small Minecraft mob made for fun as an AI project, invented together with Claude and ChatGPT.
+
+**Requirements:** Minecraft Java 1.21.1 + NeoForge 21.1.269 ✅
+
+## How to use it
+
+1. Summon it: `/summon remendon:remendon`
+2. Tame it: give it **5 damaged tools** (pickaxe, axe, shovel, hoe or sword).
+3. Repair: give your tamed Remendón a damaged tool and stay close for 10 seconds.
+
+**Cost:** 1 copper ingot (sometimes it's free ❤️)
